@@ -1,0 +1,12 @@
+00 ms A acquire: accepted
+00 ms A waits without renewing
+09 ms B acquire: rejected
+10 ms B acquire: accepted
+11 ms A resumes
+11 ms A release: rejected
+11 ms owner: B (expires at 20 ms)
+12 ms A renew: rejected
+12 ms B renew: accepted
+21 ms owner: B (expires at 22 ms)
+21 ms B release: accepted
+21 ms owner: none
